@@ -1,5 +1,5 @@
 # ADBGuard 版本牌：手机读 versionCode= 这行比对
-versionCode=70
-versionName=5.38
+versionCode=88
+versionName=5.56
 apk=https://ghfast.top/https://raw.githubusercontent.com/chengyirui/adbguard-addr/main/guard.apk
-updated=2026-11-21 14:09
+updated=2026-12-09 00:50
